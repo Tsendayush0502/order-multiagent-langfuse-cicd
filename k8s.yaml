@@ -20,8 +20,8 @@ metadata:
   name: langfuse-credentials
 type: Opaque
 stringData:
-  public-key: "pk-lf-ce346120-68b0-4aeb-9f2b-b09dd7243e98"
-  secret-key: "sk-lf-89b76ea4-b6cb-464c-8d2d-26affe042b2a"
+  public-key: "pk-lf-edd24aa8-dd85-4d75-8f7b-a45a6fbc3275"
+  secret-key: "sk-lf-94465657-32c3-40de-adfc-d831ef600b18"
 
 ---  
 apiVersion: apps/v1
